@@ -53,7 +53,7 @@ const SIZE_SIGNALS = {
  * Scrape the homepage of a domain and extract signals.
  */
 async function scrapeHomepage(domain) {
-  const urls = [`https://${domain}`, `http://${domain}`];
+  const urls = [`https://${domain}`, `https://${domain}`];
 
   for (const url of urls) {
     try {
